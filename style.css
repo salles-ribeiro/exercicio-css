@@ -1,0 +1,23 @@
+h1 {
+    color: blue;
+}
+
+h2 {
+    color: yellow
+}
+
+h3 {
+    color: green
+}
+
+#bob {
+    color:coral;
+}
+
+.curubento{
+    color:chocolate;
+}
+
+span {
+    color: black !important;
+}

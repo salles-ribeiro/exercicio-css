@@ -1,0 +1,26 @@
+#lorem {
+    color:rgb(9, 10, 10);
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight:bold;
+    /* font-style:oblique */
+    /* word-spacing: 30px;
+    letter-spacing: 10px; */
+    text-align: justify;
+   
+}
+
+i{
+    text-decoration: underline;
+}
+
+div {
+    width: 100vw;
+    height: 30vh;
+    background-color: red;
+}
+
+/* Unidades de medida */
+/* pixel */
+/* porcentagem */
+/* vh vw */
